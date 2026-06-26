@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Pages — Page 1</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="1">
+
+  <header class="site-header">
+    <div class="eyebrow">page one</div>
+    <h1>Equations</h1>
+    <p class="goal" id="11" onmouseover="text11change()" onmouseout="text11reset()">Goal: Find the Number with equations.</p>
+  </header>
+
+  <nav class="decoy-nav">
+    <a href="jk2.html">Page 2</a>
+  </nav>
+
+  <main>
+    <p class="lede">
+      Each card below has a number up top. Four of the five candidates beneath it are
+      multiples of that number — one is an impostor. Find the impostor in every column,
+      then add all five together.
+      <span id="pct5" onmouseover="t12change()" onmouseout="t12reset()">%5</span>
+    </p>
+
+    <div class="eq-grid">
+      <div class="eq-col">
+        <h3>17</h3>
+        <p>70</p><p>51</p><p>85</p><p>34</p><p>68</p>
+      </div>
+      <div class="eq-col">
+        <h3>23</h3>
+        <p>92</p><p>100</p><p>46</p><p>115</p><p>69</p>
+      </div>
+      <div class="eq-col">
+        <h3>29</h3>
+        <p>58</p><p>145</p><p>150</p><p>87</p><p>116</p>
+      </div>
+      <div class="eq-col">
+        <h3>31</h3>
+        <p>124</p><p>62</p><p>155</p><p>160</p><p>93</p>
+      </div>
+      <div class="eq-col">
+        <h3>37</h3>
+        <p>111</p><p>148</p><p>180</p><p>74</p><p>185</p>
+      </div>
+    </div>
+
+    <div class="answer-row">
+      <input type="number" id="input1" placeholder="The Number">
+      <button class="btn" onclick="checkRoom1()">Check</button>
+    </div>
+    <p class="feedback" id="feedback1"></p>
+
+    <div class="spacer"></div>
+
+    <div class="glitch-zone">
+      <button class="glitch-btn" id="next1" onclick="window.location.href='room2.html'">N̴̢̛̮̯̮̥̫̔̑̅̏͂͠e̸̤͕̦̬̱̬̅̾̌͐͝x̷͙̠̱̔̓̈́̕t̶̳̥̩̗̲̓̇̇͊̕.̴̱͙̇̆̌</button>
+    </div>
+  </main>
+
+  <a class="utility-link" href="#" onclick="resetProgress(); return false;">↺ start over</a>
+
+  <script src="escaperoom.js"></script>
+</body>
+</html>

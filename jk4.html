@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Page 4?</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #f4f1ea;
+      font-family: 'Courier New', monospace;
+      cursor: default;
+    }
+    p {
+      color: white;
+      max-width: 70ch;
+      text-align: center;
+      padding: 2rem;
+      transition: color 0.15s ease;
+    }
+    a.back {
+      position: fixed;
+      bottom: 1rem;
+      left: 1rem;
+      color: #ccc;
+      font-size: 0.75rem;
+    }
+    a.back:hover { color: #999; }
+  </style>
+</head>
+<body>
+  <p id="lmaoooo" onmouseover="changetext()" onmouseout="resettext()">wenrviowenrvoiwenrvoiwenrvoiwenrvoiwenrvoiwenrv</p>
+  <a class="back" href="room3.html">go back</a>
+  <script>
+    function changetext() {
+      document.getElementById('lmaoooo').innerHTML = "ok this is just funny now. go finish page 4 for real this time";
+      document.getElementById('lmaoooo').style.color = 'black';
+    }
+    function resettext() {
+      document.getElementById('lmaoooo').innerHTML = 'wenrviowenrvoiwenrvoiwenrvoiwenrvoiwenrvoiwenrv';
+      document.getElementById('lmaoooo').style.color = 'white';
+    }
+  </script>
+</body>
+</html>

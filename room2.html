@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Pages — Page 2</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="2">
+
+  <header class="site-header">
+    <div class="eyebrow">page two</div>
+    <h1>A Familiar Trick</h1>
+    <p class="goal">Goal: decode the message below. You've already seen this exact cipher once before — if you were paying attention.</p>
+  </header>
+
+  <nav class="decoy-nav">
+    <a href="jk3.html">Page 3</a>
+  </nav>
+
+  <main>
+    <p class="lede">Type just the number you find into the box.</p>
+
+    <div class="cipher">VJG EQFG KU HKXG QPG HQWT. AGU, VJCV YCU VJG YJQNG RWBBNG. ECTTA QP.</div>
+
+    <div class="answer-row">
+      <input type="text" id="input2" placeholder="your answer" inputmode="numeric">
+      <button class="btn" onclick="checkRoom2()">Check</button>
+    </div>
+    <p class="feedback" id="feedback2"></p>
+
+    <div class="spacer"></div>
+
+    <div class="glitch-zone">
+      <button class="glitch-btn" id="next2" onclick="window.location.href='room3.html'">N̴̢̛̮̯̮̥̫̔̑̅̏͂͠e̸̤͕̦̬̱̬̅̾̌͐͝x̷͙̠̱̔̓̈́̕t̶̳̥̩̗̲̓̇̇͊̕.̴̱͙̇̆̌</button>
+    </div>
+  </main>
+
+  <a class="utility-link" href="#" onclick="resetProgress(); return false;">↺ start over</a>
+
+  <script src="escaperoom.js"></script>
+</body>
+</html>

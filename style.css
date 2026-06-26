@@ -1,0 +1,329 @@
+/* ============================================================
+   THE PAGES — shared stylesheet
+   A "case file" aesthetic: dim desk-lamp background, aged paper
+   cards, typewriter headings, red-string accents. Decoy "jk" pages
+   intentionally do NOT use this file — see jk*.html.
+   ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Special+Elite&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;600&display=swap');
+
+:root {
+  --bg: #14110f;
+  --bg-soft: #1b1714;
+  --vignette: radial-gradient(ellipse at 50% -10%, #2a231d 0%, #14110f 60%);
+  --paper: #efe6d2;
+  --paper-2: #e6dabb;
+  --ink: #211c16;
+  --ink-soft: #4a4138;
+  --red: #ad2b27;
+  --red-bright: #d4453f;
+  --gold: #b08d57;
+  --ghost: #8a8074;
+  --line: rgba(176, 141, 87, 0.35);
+
+  --font-type: 'Special Elite', 'Courier New', monospace;
+  --font-body: 'EB Garamond', Georgia, serif;
+  --font-mono: 'JetBrains Mono', 'Courier New', monospace;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--vignette), var(--bg);
+  background-attachment: fixed;
+  color: var(--paper);
+  font-family: var(--font-body);
+  font-size: 1.125rem;
+  line-height: 1.7;
+}
+
+::selection { background: var(--red); color: var(--paper); }
+
+a { color: var(--gold); }
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+  outline: 2px solid var(--red-bright);
+  outline-offset: 3px;
+}
+
+/* ---------- Header / Nav ---------- */
+
+.site-header {
+  text-align: center;
+  padding: 3.5rem 1.5rem 1rem;
+}
+
+.site-header h1 {
+  font-family: var(--font-type);
+  font-size: clamp(2rem, 6vw, 3rem);
+  letter-spacing: 0.04em;
+  margin: 0 0 0.4rem;
+  cursor: default;
+}
+
+.eyebrow {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--ghost);
+}
+
+.goal {
+  max-width: 640px;
+  margin: 0.75rem auto 0;
+  color: var(--ghost);
+  font-style: italic;
+  cursor: default;
+}
+
+.decoy-nav {
+  text-align: center;
+  padding: 0.5rem 0 2rem;
+}
+
+.decoy-nav a {
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  text-decoration: none;
+  border-bottom: 1px dashed var(--line);
+  padding-bottom: 2px;
+}
+
+.decoy-nav a:hover { color: var(--red-bright); }
+
+/* ---------- Main column ---------- */
+
+main {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 0 1.5rem 4rem;
+}
+
+.lede {
+  text-align: center;
+  color: var(--ghost);
+}
+
+/* ---------- Paper card (the "torn page" motif) ---------- */
+
+.page-card {
+  position: relative;
+  background: var(--paper);
+  color: var(--ink);
+  padding: 2rem 1.75rem;
+  margin: 2rem 0;
+  box-shadow: 0 18px 40px rgba(0,0,0,0.45);
+}
+
+.page-card::before,
+.page-card::after {
+  content: "";
+  position: absolute;
+  left: 0; right: 0; height: 9px;
+  background:
+    linear-gradient(135deg, transparent 50%, var(--paper) 50%) 0 0/14px 14px,
+    linear-gradient(-135deg, transparent 50%, var(--paper) 50%) 0 0/14px 14px;
+}
+.page-card::before { top: -8px; }
+.page-card::after  { bottom: -8px; transform: rotate(180deg); }
+
+.page-card h2 {
+  font-family: var(--font-type);
+  font-size: 1.15rem;
+  margin-top: 0;
+}
+
+/* ---------- Hover-reveal text (the site's running gimmick) ---------- */
+
+.reveal {
+  cursor: help;
+  border-bottom: 1px dotted var(--ghost);
+  transition: color 0.15s ease;
+}
+
+/* ---------- Puzzle grid (Room 1) ---------- */
+
+.eq-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+
+.eq-col {
+  background: var(--paper-2);
+  border: 1px solid var(--ink-soft);
+  padding: 0.85rem 0.5rem;
+  text-align: center;
+  color: var(--ink);
+}
+
+.eq-col h3 {
+  font-family: var(--font-type);
+  font-size: 1.6rem;
+  margin: 0 0 0.6rem;
+  color: var(--red);
+}
+
+.eq-col p {
+  margin: 0.3rem 0;
+  font-family: var(--font-mono);
+  font-size: 0.95rem;
+  color: var(--ink);
+}
+
+/* ---------- Cipher block (Room 2) ---------- */
+
+.cipher {
+  font-family: var(--font-mono);
+  font-size: 1.05rem;
+  letter-spacing: 0.04em;
+  background: var(--bg-soft);
+  color: var(--paper);
+  border-left: 3px solid var(--red);
+  padding: 1.25rem 1.5rem;
+  margin: 1.5rem 0;
+  white-space: pre-wrap;
+}
+
+/* ---------- Answer form ---------- */
+
+.answer-row {
+  display: flex;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+  align-items: center;
+  margin-top: 1.5rem;
+}
+
+.answer-row input {
+  font-family: var(--font-mono);
+  font-size: 1.05rem;
+  padding: 0.6rem 0.8rem;
+  border: 1px solid var(--ink-soft);
+  background: #fff;
+  color: var(--ink);
+  width: 14ch;
+}
+
+.btn {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.95rem;
+  background: var(--bg-soft);
+  color: var(--paper);
+  border: 1px solid var(--gold);
+  padding: 0.65rem 1.2rem;
+  cursor: pointer;
+  text-decoration: none;
+}
+.btn:hover { background: var(--red); border-color: var(--red); color: var(--paper); }
+
+.feedback {
+  min-height: 1.4em;
+  margin-top: 0.75rem;
+  font-family: var(--font-mono);
+  font-size: 0.9rem;
+}
+.feedback.bad { color: var(--red-bright); }
+.feedback.good { color: #6fae6f; }
+
+/* ---------- Glitch CTA button (zalgo text) ---------- */
+
+.spacer { height: 60vh; }
+
+.glitch-zone {
+  text-align: center;
+  padding: 3rem 0 6rem;
+}
+
+.glitch-btn {
+  display: none;
+  font-family: var(--font-type);
+  font-size: 1.4rem;
+  background: transparent;
+  color: var(--red-bright);
+  border: 1px solid var(--red);
+  padding: 0.9rem 2.2rem;
+  cursor: pointer;
+  letter-spacing: 0.05em;
+  text-shadow: 0 0 8px rgba(212,69,63,0.6);
+  animation: flicker 3.5s infinite;
+}
+.glitch-btn.shown { display: inline-block; }
+.glitch-btn:hover {
+  background: var(--red);
+  color: var(--bg);
+  text-shadow: none;
+}
+
+@keyframes flicker {
+  0%, 92%, 100% { opacity: 1; }
+  93% { opacity: 0.4; }
+  95% { opacity: 0.9; }
+  96% { opacity: 0.3; }
+  97% { opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .glitch-btn { animation: none; }
+}
+
+/* ---------- Lock overlay (the "no going back" rule, enforced) ---------- */
+
+.lock-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(10,8,7,0.96);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 2rem;
+  z-index: 999;
+}
+
+.lock-card {
+  max-width: 460px;
+}
+
+.lock-card h2 {
+  font-family: var(--font-type);
+  color: var(--red-bright);
+}
+
+/* ---------- Footer / utility links ---------- */
+
+.utility-link {
+  position: fixed;
+  bottom: 1rem;
+  right: 1rem;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--ghost);
+  text-decoration: none;
+  opacity: 0.6;
+}
+.utility-link:hover { opacity: 1; color: var(--red-bright); }
+
+/* ---------- Finish page ---------- */
+
+.time-readout {
+  font-family: var(--font-type);
+  font-size: 2.5rem;
+  color: var(--red-bright);
+  text-align: center;
+  margin: 1.5rem 0;
+}
+
+@media (max-width: 480px) {
+  body { font-size: 1rem; }
+  .page-card { padding: 1.5rem 1.1rem; }
+}

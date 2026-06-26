@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Pages — Page 4</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="4">
+
+  <header class="site-header">
+    <div class="eyebrow">page four</div>
+    <h1>The Total</h1>
+    <p class="goal">Goal: add up every number you found on the first three pages.</p>
+  </header>
+
+  <main>
+    <p class="lede">
+      If you skipped one, well — you know what to do. Go find it, while you still can.
+    </p>
+
+    <div class="answer-row">
+      <input type="number" id="input4" placeholder="The Number">
+      <button class="btn" onclick="checkRoom4()">Check</button>
+    </div>
+    <p class="feedback" id="feedback4"></p>
+
+    <div class="spacer"></div>
+
+    <div class="glitch-zone">
+      <button class="glitch-btn" id="next4" onclick="window.location.href='finish.html'">F̴̬̆į̶̢̈ń̵̗i̶̧͆s̴̜̈h̷̭̃.̷̛̗</button>
+    </div>
+  </main>
+
+  <a class="utility-link" href="#" onclick="resetProgress(); return false;">↺ start over</a>
+
+  <script src="escaperoom.js"></script>
+</body>
+</html>

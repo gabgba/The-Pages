@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Pages — Page 3</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="3">
+
+  <header class="site-header">
+    <div class="eyebrow">page three</div>
+    <h1>Patience</h1>
+    <p class="goal">Goal: read carefully. Not every word here is just a word.</p>
+  </header>
+
+  <nav class="decoy-nav">
+    <a href="jk4.html">Page 4</a>
+  </nav>
+
+  <main>
+    <div class="page-card">
+      <p>
+        Page Three doesn't want to be read in a hurry.
+        <span class="reveal" id="h1" onmouseover="revealWord('h1','6')" onmouseout="resetWord('h1')">Slow</span>
+        down, and let your cursor linger — even on the
+        <span class="reveal" id="h2" onmouseover="revealWord('h2','1')" onmouseout="resetWord('h2')">boring</span>
+        words. The trick was never about speed. It was always about
+        <span class="reveal" id="h3" onmouseover="revealWord('h3','8')" onmouseout="resetWord('h3')">patience</span>,
+        read left to right.
+      </p>
+    </div>
+
+    <div class="answer-row">
+      <input type="number" id="input3" placeholder="The Number">
+      <button class="btn" onclick="checkRoom3()">Check</button>
+    </div>
+    <p class="feedback" id="feedback3"></p>
+
+    <div class="spacer"></div>
+
+    <div class="glitch-zone">
+      <button class="glitch-btn" id="next3" onclick="window.location.href='room4.html'">N̴̢̛̮̯̮̥̫̔̑̅̏͂͠e̸̤͕̦̬̱̬̅̾̌͐͝x̷͙̠̱̔̓̈́̕t̶̳̥̩̗̲̓̇̇͊̕.̴̱͙̇̆̌</button>
+    </div>
+  </main>
+
+  <a class="utility-link" href="#" onclick="resetProgress(); return false;">↺ start over</a>
+
+  <script src="escaperoom.js"></script>
+</body>
+</html>

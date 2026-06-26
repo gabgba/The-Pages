@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Pages</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="0">
+
+  <header class="site-header">
+    <div class="eyebrow">a found-document puzzle</div>
+    <h1 id="1" onmouseover="text1change()" onmouseout="text1reset()">The Pages</h1>
+  </header>
+
+  <nav class="decoy-nav">
+    <a href="jk.html">Page 1</a>
+  </nav>
+
+  <main>
+    <section class="page-card">
+      <h2>What is "The Pages"?</h2>
+      <p>"The Pages" is an interactive puzzle where you have to find clues,<br>
+        solve riddles, and complete tasks to achieve a specific goal — but without a time limit.</p>
+      <p id="2" onmouseover="text2change()" onmouseout="text2reset()">In The Pages, it's recommended to work as an individual but, <br>you can work as a team if required.</p>
+      <p>Instead of a time limit, you complete "The Pages" as fast as you can. There's a clock running — you just can't see it yet.</p>
+    </section>
+
+    <section class="page-card">
+      <h2>The Gimmick in "The Pages"</h2>
+      <p id="3" onmouseover="text3change()" onmouseout="text3reset()">The Gimmick in "The Pages" is that if you put your cursor here,...</p>
+    </section>
+
+    <section class="page-card">
+      <h2 id="5" onmouseover="text5change()" onmouseout="text5reset()">The Rules</h2>
+      <p id="6" onmouseover="text6change()" onmouseout="text6reset()">
+        If you click go to a higher page number, such as Page 3, you can't come back to Page 2, 1, or this page.
+      </p>
+      <p id="7" onmouseover="text7change()" onmouseout="text7reset()">Remember, Gxgtavjkpi ku wughwn qvjgt yca qt qvjgt, uqogjqy.</p>
+    </section>
+
+    <p class="lede">If you think you're ready, click on the underlined blue text at the top of this page.</p>
+
+    <div class="spacer"></div>
+
+    <p class="lede" id="4" onmouseover="text4change()" onmouseout="text4reset()">i was obviously joking go back up</p>
+
+    <div class="glitch-zone">
+      <button class="glitch-btn shown" onclick="beginGame()">Begin.</button>
+    </div>
+  </main>
+
+  <a class="utility-link" href="#" onclick="resetProgress(); return false;">↺ start over</a>
+
+  <script src="escaperoom.js"></script>
+</body>
+</html>
